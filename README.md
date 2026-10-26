@@ -2,7 +2,7 @@
 
 MBA (Business Analytics) student at **CHRIST University, Pune Lavasa** and Research Analyst Intern at **Khodke Solutions**. I turn messy business data into decisions, mostly in marketing, CRM, finance and risk.
 
-**Open to entry-level business, CRM, marketing and campaign analyst roles.**
+**Open to entry-level business, CRM, marketing and campaign analyst roles.** Connect on [LinkedIn](https://www.linkedin.com/in/alex-abraham629).
 
 **Tools:** Python (pandas, scikit-learn, XGBoost) · SQL (MySQL) · R · Power BI · Advanced Excel (Solver)
 
