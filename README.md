@@ -1,6 +1,6 @@
 ## Hi, I'm Alex Abraham 👋
 
-MBA (Business Analytics) student at **CHRIST University, Pune Lavasa** and Research Analyst Intern at **Khodke Solutions**. I turn messy business data into decisions, mostly in marketing, CRM, finance and risk.
+MBA (Business Analytics) student at **CHRIST University, Pune Lavasa** and Market Research Intern at **Khodke Solutions**. I turn messy business data into decisions, mostly in marketing, CRM, finance and risk.
 
 **Open to entry-level business, CRM, marketing and campaign analyst roles.** Connect on [LinkedIn](https://www.linkedin.com/in/alex-abraham629).
 
